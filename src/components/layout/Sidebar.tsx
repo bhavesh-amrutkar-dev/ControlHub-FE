@@ -10,7 +10,7 @@ import {
   ActivitySquare,
   Settings,
 } from "lucide-react";
-import { useSidebar } from "@/hooks/userSidebar";
+import { useSidebar } from "@/src/hooks/userSidebar";
 
 const iconMap = {
   LayoutDashboard,

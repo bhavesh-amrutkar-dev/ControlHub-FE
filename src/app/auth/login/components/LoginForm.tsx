@@ -5,12 +5,12 @@
 import Link from "next/link";
 import { Mail } from "lucide-react";
 
-import Input from "@/components/ui/input";
-import Button from "@/components/ui/button";
-import Divider from "@/components/ui/divider";
-import PasswordInput from "@/components/ui/password-input";
-import Checkbox from "@/components/ui/checkout";
-import AuthSocialButton from "@/components/ui/auth-social";
+import Input from "@/src/components/ui/input";
+import Button from "@/src/components/ui/button";
+import Divider from "@/src/components/ui/divider";
+import PasswordInput from "@/src/components/ui/password-input";
+import Checkbox from "@/src/components/ui/checkout";
+import AuthSocialButton from "@/src/components/ui/auth-social";
 
 export default function LoginForm() {
     return (

@@ -1,6 +1,6 @@
-import Sidebar from "@/components/layout/Sidebar";
-import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer";
+import Sidebar from "@/src/components/layout/Sidebar";
+import Header from "@/src/components/layout/Header";
+import Footer from "@/src/components/layout/Footer";
 
 export default function DashboardLayout({
   children,
